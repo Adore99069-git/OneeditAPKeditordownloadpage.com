@@ -1,0 +1,6 @@
+{
+  "name": "One Edit APK Editor",
+  "description": "Download page for One Edit APK Editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
